@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LUNO | Women</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial}
+body{background:#0b0b0b;color:#fff}
+
+/* HEADER */
+header{
+  position:fixed;top:0;width:100%;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:24px 80px;z-index:10;
+}
+header h1{letter-spacing:6px;font-size:22px}
+header a{
+  margin-left:32px;
+  text-decoration:none;
+  color:#e6e6e6;
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+/* HERO */
+.hero{
+  height:60vh;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  padding-left:100px;
+}
+.hero h2{font-size:78px;letter-spacing:8px}
+.hero p{margin-top:20px;color:#c9b99a;letter-spacing:3px}
+
+/* PRODUCTS – EDITORIAL STYLE */
+.products{
+  padding:120px 80px;
+  display:flex;
+  flex-direction:column;
+  gap:80px;
+}
+
+.item{
+  display:flex;
+  gap:60px;
+  align-items:center;
+  cursor:pointer;
+  transition:transform .3s ease;
+}
+.item:hover{transform:translateY(-6px)}
+
+.item img{
+  width:380px;
+  border-radius:26px;
+}
+
+.info h3{
+  font-size:28px;
+  letter-spacing:2px;
+}
+.info p{
+  margin:12px 0;
+  color:#aaa;
+  max-width:420px;
+}
+.price{
+  color:#c6a56a;
+  font-size:18px;
+  letter-spacing:1px;
+}
+
+/* FOOTER */
+footer{
+  padding:40px;
+  text-align:center;
+  color:#777;
+  font-size:12px;
+}
+
+/* WHATSAPP */
+.wa{
+  position:fixed;
+  bottom:26px;right:26px;
+  background:#25D366;color:#fff;
+  padding:16px 18px;
+  border-radius:50%;
+  text-decoration:none;
+  font-size:24px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .hero{padding:40px}
+  .hero h2{font-size:44px}
+  .products{padding:50px}
+  .item{flex-direction:column}
+  .item img{width:100%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LUNO</h1>
+  <nav>
+    <a href="index.html.html">HOME</a>
+    <a href="clothing.html.html">CLOTHING</a>
+    <a href="skincare.html.html">SKINCARE</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>WOMEN</h2>
+    <p>ELEGANT · SOFT · ICONIC</p>
+  </div>
+</section>
+
+<section class="products">
+
+  <div class="item"
+  onclick="location.href='product.html.html?name=Silk%20Dress&price=4999&img=https://images.unsplash.com/photo-1520975682031-ae9c2c9b1f2f&desc=Elegant%20silk%20dress%20for%20evening%20wear'">
+    <img src="https://images.unsplash.com/photo-1520975682031-ae9c2c9b1f2f">
+    <div class="info">
+      <h3>Silk Dress</h3>
+      <p>Fluid silhouette crafted in premium silk for timeless elegance.</p>
+      <div class="price">4,999 PKR</div>
+    </div>
+  </div>
+
+  <div class="item"
+  onclick="location.href='product.html.html?name=Luxury%20Top&price=2799&img=https://images.unsplash.com/photo-1503342217505-b0a15ec3261c&desc=Minimal%20luxury%20daily%20wear%20top'">
+    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+    <div class="info">
+      <h3>Luxury Top</h3>
+      <p>Minimal design with soft-touch fabric for everyday luxury.</p>
+      <div class="price">2,799 PKR</div>
+    </div>
+  </div>
+
+  <div class="item"
+  onclick="location.href='product.html.html?name=Designer%20Jacket&price=6499&img=https://images.unsplash.com/photo-1539008835657-9e8e9680c956&desc=Statement%20designer%20jacket'">
+    <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956">
+    <div class="info">
+      <h3>Designer Jacket</h3>
+      <p>Structured form with a bold luxury aesthetic.</p>
+      <div class="price">6,499 PKR </div>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2025 LUNO — Women’s Luxury Wear
+</footer>
+
+<!-- WHATSAPP -->
+<a class="wa"
+href="https://wa.me/447921139565?text=Hi%20LUNO%20I%20want%20to%20buy%20women%20wear"
+target="_blank">💬</a>
+
+</body>
+</html>

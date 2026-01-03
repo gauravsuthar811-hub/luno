@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LUNO | Clothing</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial}
+body{background:#0b0b0b;color:#fff}
+
+/* HEADER (SAME AS HOME) */
+header{
+  position:fixed;top:0;width:100%;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:24px 80px;z-index:10;
+}
+header h1{letter-spacing:6px;font-size:22px}
+header a{
+  margin-left:32px;
+  text-decoration:none;
+  color:#e6e6e6;
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+/* HERO */
+.hero{
+  height:70vh;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1445205170230-053b83016050");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  padding-left:100px;
+}
+.hero h2{font-size:82px;letter-spacing:8px}
+.hero p{margin-top:20px;color:#c9b99a;letter-spacing:3px}
+
+/* CATEGORY SECTION */
+.categories{
+  display:flex;
+  gap:40px;
+  padding:120px 80px;
+}
+
+.cat{
+  flex:1;
+  height:65vh;
+  border-radius:30px;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:flex-end;
+  padding:50px;
+  cursor:pointer;
+  transition:transform .3s ease;
+}
+.cat:hover{transform:translateY(-10px)}
+
+.cat h3{
+  font-size:44px;
+  letter-spacing:6px;
+}
+.cat span{
+  display:block;
+  margin-top:10px;
+  font-size:13px;
+  letter-spacing:2px;
+  color:#c6a56a;
+}
+
+/* MEN */
+.men{
+  background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1489987707025-afc232f7ea0f");
+}
+
+/* WOMEN */
+.women{
+  background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d");
+}
+
+/* KIDS */
+.kids{
+  background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1519238263530-99bdd11df2ea");
+}
+
+/* FOOTER */
+footer{
+  padding:40px;
+  text-align:center;
+  color:#777;
+  font-size:12px;
+}
+
+/* WHATSAPP */
+.wa{
+  position:fixed;
+  bottom:26px;right:26px;
+  background:#25D366;color:#fff;
+  padding:16px 18px;
+  border-radius:50%;
+  text-decoration:none;
+  font-size:24px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .hero{padding:40px}
+  .hero h2{font-size:46px}
+  .categories{
+    flex-direction:column;
+    padding:50px;
+  }
+  .cat{height:50vh}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LUNO</h1>
+  <nav>
+    <a href="index.html.html">HOME</a>
+    <a href="clothing.html.html">CLOTHING</a>
+    <a href="skincare.html.html">SKINCARE</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>CLOTHING</h2>
+    <p>MEN · WOMEN · KIDS</p>
+  </div>
+</section>
+
+<section class="categories">
+  <div class="cat men" onclick="location.href='mens.html.html'">
+    <div>
+      <h3>MEN</h3>
+      <span>BOLD · STRUCTURED · TIMELESS</span>
+    </div>
+  </div>
+
+  <div class="cat women" onclick="location.href='womens.html.html'">
+    <div>
+      <h3>WOMEN</h3>
+      <span>ELEGANT · SOFT · ICONIC</span>
+    </div>
+  </div>
+
+  <div class="cat kids" onclick="location.href='kids.html.html'">
+    <div>
+      <h3>KIDS</h3>
+      <span>PLAYFUL · COMFORT · STYLE</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 LUNO — Luxury Clothing
+</footer>
+
+<!-- WHATSAPP -->
+<a class="wa"
+href="https://wa.me/447921139565?text=Hi%20LUNO%20I%20want%20to%20buy%20clothing"
+target="_blank">💬</a>
+
+</body>
+</html>

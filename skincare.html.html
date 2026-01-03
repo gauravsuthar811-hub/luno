@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LUNO | Skincare</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial}
+body{background:#0b0b0b;color:#fff}
+
+/* HEADER (SAME AS HOME & CLOTHING) */
+header{
+  position:fixed;top:0;width:100%;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:24px 80px;z-index:10;
+}
+header h1{letter-spacing:6px;font-size:22px}
+header a{
+  margin-left:32px;
+  text-decoration:none;
+  color:#e6e6e6;
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+/* HERO */
+.hero{
+  height:70vh;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  padding-left:100px;
+}
+.hero h2{font-size:82px;letter-spacing:8px}
+.hero p{margin-top:20px;color:#c9b99a;letter-spacing:3px}
+
+/* PRODUCTS GRID */
+.products{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+  padding:120px 80px;
+}
+
+.card{
+  cursor:pointer;
+  transition:transform .3s ease;
+}
+.card:hover{transform:translateY(-8px)}
+
+.card img{
+  width:100%;
+  border-radius:22px;
+}
+.card h3{
+  margin-top:16px;
+  font-size:16px;
+  letter-spacing:1px;
+}
+.card p{
+  margin-top:6px;
+  color:#c6a56a;
+  font-size:14px;
+}
+
+/* FOOTER */
+footer{
+  padding:40px;
+  text-align:center;
+  color:#777;
+  font-size:12px;
+}
+
+/* WHATSAPP */
+.wa{
+  position:fixed;
+  bottom:26px;right:26px;
+  background:#25D366;color:#fff;
+  padding:16px 18px;
+  border-radius:50%;
+  text-decoration:none;
+  font-size:24px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .hero{padding:40px}
+  .hero h2{font-size:46px}
+  .products{
+    grid-template-columns:1fr 1fr;
+    padding:50px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LUNO</h1>
+  <nav>
+    <a href="index.html.html">HOME</a>
+    <a href="clothing.html.html">CLOTHING</a>
+    <a href="skincare.html.html">SKINCARE</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>SKINCARE</h2>
+    <p>CLEAN · LUXURY · EFFECTIVE</p>
+  </div>
+</section>
+
+<section class="products">
+
+  <div class="card"
+  onclick="location.href='product.html.html?name=Glow%20Serum&price=1899&img=https://images.unsplash.com/photo-1585238342028-4bbc5b77f7c9&desc=Luxury%20vitamin%20C%20serum'">
+    <img src="https://images.unsplash.com/photo-1585238342028-4bbc5b77f7c9">
+    <h3>Glow Serum</h3>
+    <p>1,899 PKR</p>
+  </div>
+
+  <div class="card"
+  onclick="location.href='product.html.html?name=Hydra%20Cream&price=2299&img=https://images.unsplash.com/photo-1556228578-8c89e6adf883&desc=Deep%20hydration%20cream'">
+    <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883">
+    <h3>Hydra Cream</h3>
+    <p>2,299 PKR</p>
+  </div>
+
+  <div class="card"
+  onclick="location.href='product.html.html?name=Face%20Cleanser&price=1499&img=https://images.unsplash.com/photo-1611930022173-5613c8a6b1c1&desc=Gentle%20daily%20cleanser'">
+    <img src="https://images.unsplash.com/photo-1611930022173-5613c8a6b1c1">
+    <h3>Face Cleanser</h3>
+    <p>1,499 PKR</p>
+  </div>
+
+  <div class="card"
+  onclick="location.href='product.html.html?name=Night%20Repair&price=2599&img=https://images.unsplash.com/photo-1596462502278-27bfdc403348&desc=Overnight%20skin%20repair'">
+    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348">
+    <h3>Night Repair</h3>
+    <p>2,599 PKR</p>
+  </div>
+
+</section>
+
+<footer>
+  © 2025 LUNO — Luxury Skincare
+</footer>
+
+<!-- WHATSAPP -->
+<a class="wa"
+href="https://wa.me/447921139565?text=Hi%20LUNO%20I%20want%20to%20buy%20skincare"
+target="_blank">💬</a>
+
+</body>
+</html>

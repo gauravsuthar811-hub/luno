@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LUNO | Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial}
+body{background:#0b0b0b;color:#fff}
+
+/* HEADER */
+header{
+  position:fixed;top:0;width:100%;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:24px 80px;z-index:10;
+}
+header h1{letter-spacing:6px;font-size:22px}
+header a{
+  margin-left:32px;
+  text-decoration:none;
+  color:#e6e6e6;
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  padding-left:100px;
+}
+.hero h2{font-size:86px;letter-spacing:8px}
+.hero p{margin:26px 0;color:#c9b99a;letter-spacing:3px}
+
+/* TWO BOX SECTION */
+.box-wrap{
+  display:flex;
+  gap:40px;
+  padding:120px 80px;
+}
+.box{
+  flex:1;
+  height:70vh;
+  border-radius:30px;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:flex-end;
+  padding:50px;
+  cursor:pointer;
+}
+.box h3{
+  font-size:42px;
+  letter-spacing:6px;
+}
+.box span{
+  display:block;
+  margin-top:10px;
+  color:#c6a56a;
+  letter-spacing:2px;
+  font-size:13px;
+}
+
+/* CLOTHING */
+.clothing{
+  background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1445205170230-053b83016050");
+}
+
+/* SKINCARE */
+.skincare{
+  background:
+    linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd");
+}
+
+/* FOOTER */
+footer{
+  padding:40px;
+  text-align:center;
+  color:#777;
+  font-size:12px;
+}
+
+/* WHATSAPP */
+.wa{
+  position:fixed;
+  bottom:26px;right:26px;
+  background:#25D366;color:#fff;
+  padding:16px 18px;
+  border-radius:50%;
+  text-decoration:none;
+  font-size:24px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LUNO</h1>
+  <nav>
+    <a href="index.html.html">HOME</a>
+    <a href="clothing.html.html">CLOTHING</a>
+    <a href="skincare.html.html">SKINCARE</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>WEAR<br>FEEL</h2>
+    <p>LUXURY FASHION & SKINCARE</p>
+  </div>
+</section>
+
+<!-- 🔥 TWO CLICKABLE BOXES -->
+<section class="box-wrap">
+  <div class="box clothing" onclick="location.href='clothing.html.html'">
+    <div>
+      <h3>CLOTHING</h3>
+      <span>MEN · WOMEN · KIDS</span>
+    </div>
+  </div>
+
+  <div class="box skincare" onclick="location.href='skincare.html.html'">
+    <div>
+      <h3>SKINCARE</h3>
+      <span>CLEAN · LUXURY · EFFECTIVE</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 LUNO — Luxury Fashion & Skincare
+</footer>
+
+<!-- WHATSAPP -->
+<a class="wa"
+href="https://wa.me/447921139565?text=Hi%20LUNO%20I%20want%20to%20shop"
+target="_blank">💬</a>
+
+</body>
+</html>

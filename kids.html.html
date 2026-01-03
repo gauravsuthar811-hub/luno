@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LUNO | Kids</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial}
+body{background:#0b0b0b;color:#fff}
+
+/* HEADER */
+header{
+  position:fixed;top:0;width:100%;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:24px 80px;z-index:10;
+}
+header h1{letter-spacing:6px;font-size:22px}
+header a{
+  margin-left:32px;
+  text-decoration:none;
+  color:#e6e6e6;
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+/* HERO */
+.hero{
+  height:60vh;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1519238263530-99bdd11df2ea");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  padding-left:100px;
+}
+.hero h2{font-size:78px;letter-spacing:8px}
+.hero p{margin-top:20px;color:#c9b99a;letter-spacing:3px}
+
+/* PRODUCTS GRID */
+.products{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:50px;
+  padding:120px 80px;
+}
+
+.card{
+  cursor:pointer;
+  text-align:center;
+  transition:transform .3s ease;
+}
+.card:hover{transform:translateY(-8px)}
+
+.card img{
+  width:100%;
+  border-radius:22px;
+}
+.card h3{
+  margin-top:16px;
+  font-size:16px;
+  letter-spacing:1px;
+}
+.card p{
+  margin-top:6px;
+  color:#c6a56a;
+  font-size:14px;
+}
+
+/* FOOTER */
+footer{
+  padding:40px;
+  text-align:center;
+  color:#777;
+  font-size:12px;
+}
+
+/* WHATSAPP */
+.wa{
+  position:fixed;
+  bottom:26px;right:26px;
+  background:#25D366;color:#fff;
+  padding:16px 18px;
+  border-radius:50%;
+  text-decoration:none;
+  font-size:24px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .hero{padding:40px}
+  .hero h2{font-size:44px}
+  .products{
+    grid-template-columns:1fr;
+    padding:50px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LUNO</h1>
+  <nav>
+    <a href="index.html.html">HOME</a>
+    <a href="clothing.html.html">CLOTHING</a>
+    <a href="skincare.html.html">SKINCARE</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>KIDS</h2>
+    <p>COMFORT · PLAYFUL · SAFE</p>
+  </div>
+</section>
+
+<section class="products">
+
+  <div class="card"
+  onclick="location.href='product.html.html?name=Kids%20Hoodie&price=1799&img=https://images.unsplash.com/photo-1600180758890-6b94519d7e29&desc=Soft%20cotton%20hoodie%20for%20kids'">
+    <img src="https://images.unsplash.com/photo-1600180758890-6b94519d7e29">
+    <h3>Kids Hoodie</h3>
+    <p>₹1,799</p>
+  </div>
+
+  <div class="card"
+  onclick="location.href='product.html.html?name=Kids%20T-Shirt&price=999&img=https://images.unsplash.com/photo-1620799139507-2a76f79c9c78&desc=Breathable%20daily%20wear%20t-shirt'">
+    <img src="https://images.unsplash.com/photo-1620799139507-2a76f79c9c78">
+    <h3>Kids T-Shirt</h3>
+    <p>₹999</p>
+  </div>
+
+  <div class="card"
+  onclick="location.href='product.html.html?name=Kids%20Jacket&price=2499&img=https://images.unsplash.com/photo-1542060748-10c28b62716b&desc=Warm%20and%20comfortable%20jacket'">
+    <img src="https://images.unsplash.com/photo-1542060748-10c28b62716b">
+    <h3>Kids Jacket</h3>
+    <p>₹2,499</p>
+  </div>
+
+</section>
+
+<footer>
+  © 2025 LUNO — Kids Wear
+</footer>
+
+<!-- WHATSAPP -->
+<a class="wa"
+href="https://wa.me/447921139565?text=Hi%20LUNO%20I%20want%20to%20buy%20kids%20wear"
+target="_blank">💬</a>
+
+</body>
+</html>
